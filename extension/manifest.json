@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Simple CNMOOC",
+  "version": "1.0.0",
+  "description": "让 CNMOOC 视频观看更轻松：自动播放下一节、记住倍速与静音偏好，恢复中断播放，专注课程学习。",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://cnmooc.sjtu.cn/portal/session/unitNavigation/*.mooc*",
+        "https://cnmooc.sjtu.cn/study/initplay/*.mooc*"
+      ],
+      "js": [
+        "course.js",
+        "queue.js",
+        "playback.js",
+        "resume.js",
+        "checkpoint.js",
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "homepage_url": "https://github.com/Littleor/Simple-CNMOOC"
+}

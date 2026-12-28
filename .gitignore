@@ -1,0 +1,25 @@
+# Dependencies and generated output
+node_modules/
+coverage/
+dist/
+artifacts/
+*.zip
+*.crx
+
+# Personal data, recordings, credentials and local configuration
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+local/
+recordings/
+screenshots/
+.vscode/
+.idea/
+.t3/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db

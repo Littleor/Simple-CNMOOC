@@ -1,0 +1,18 @@
+{
+  "name": "simple-cnmooc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A CNMOOC viewing companion for easier lesson navigation and playback preferences.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Littleor/Simple-CNMOOC.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/*.test.cjs"
+  }
+}
